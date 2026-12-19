@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Yashfa Shah 👋
 
-<!--
-**yashfa-shah/yashfa-shah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BSCS Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in software development, programming, and building practical projects. I enjoy learning new technologies and turning ideas into working applications.
+
+---
+
+### 💻 Technical Skills
+
+- **Programming Languages:** C++, C#, Python
+- **Web Development:** HTML, CSS, PHP
+- **Database:** MySQL
+- **Tools:** Visual Studio, Git, GitHub
+
+---
+
+### 🚀 My Projects
+
+| Project | Technology | Description |
+|---|---|---|
+| Inventory Management System | C++ | Product management, stock tracking, shopping cart and sales reports. |
+| More Projects | Coming Soon | More projects will be added here. |
+
+---
+
+### 📚 Currently Learning
+
+- Data Structures and Algorithms
+- Software Development
+- Python Programming
+- Git and GitHub
+
+---
+
+### 🎯 My Goals
+
+- Improve programming and problem-solving skills.
+- Build practical software projects.
+- Explore new technologies.
+- Grow as a professional software developer.
+
+---
+
+### 📫 Connect With Me
+
+- GitHub: [@yashfa-shah](https://github.com/yashfa-shah)
+
+---
+
+⭐ *Learning every day, building step by step!*
